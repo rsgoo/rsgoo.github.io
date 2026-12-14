@@ -20,5 +20,8 @@
     "hexo-renderer-marked": "^1.0.1",
     "hexo-renderer-stylus": "^0.3.3",
     "hexo-server": "^0.3.3"
+  },
+  "overrides": {
+    "chokidar": "3.6.0"
   }
 }
